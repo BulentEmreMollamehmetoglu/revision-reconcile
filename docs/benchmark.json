@@ -1,0 +1,56 @@
+[
+  {
+    "operations": 64,
+    "concurrency_limit": 8,
+    "elapsed_ms": 145.56,
+    "operations_per_second": 439.7,
+    "p50_ms": 82.15,
+    "p95_ms": 125.5,
+    "max_ms": 143.66,
+    "status_counts": {
+      "merged": 63,
+      "applied": 1
+    },
+    "lost_fields": 0,
+    "duplicate_submissions": 16,
+    "duplicate_new_commits": 1,
+    "duplicate_replays": 15,
+    "final_revision_after_reopen": 66
+  },
+  {
+    "operations": 64,
+    "concurrency_limit": 8,
+    "elapsed_ms": 116.0,
+    "operations_per_second": 551.7,
+    "p50_ms": 56.75,
+    "p95_ms": 100.14,
+    "max_ms": 115.6,
+    "status_counts": {
+      "applied": 1,
+      "merged": 63
+    },
+    "lost_fields": 0,
+    "duplicate_submissions": 16,
+    "duplicate_new_commits": 1,
+    "duplicate_replays": 15,
+    "final_revision_after_reopen": 66
+  },
+  {
+    "operations": 64,
+    "concurrency_limit": 8,
+    "elapsed_ms": 109.22,
+    "operations_per_second": 586.0,
+    "p50_ms": 61.86,
+    "p95_ms": 95.87,
+    "max_ms": 108.35,
+    "status_counts": {
+      "merged": 63,
+      "applied": 1
+    },
+    "lost_fields": 0,
+    "duplicate_submissions": 16,
+    "duplicate_new_commits": 1,
+    "duplicate_replays": 15,
+    "final_revision_after_reopen": 66
+  }
+]

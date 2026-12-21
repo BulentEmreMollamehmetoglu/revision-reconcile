@@ -1,0 +1,133 @@
+{
+  "first": {
+    "document": "policy",
+    "revision": 2,
+    "status": "applied",
+    "replayed": false
+  },
+  "disjoint": {
+    "document": "policy",
+    "revision": 3,
+    "status": "merged",
+    "replayed": false
+  },
+  "conflict": {
+    "document": "policy",
+    "revision": 3,
+    "status": "review_required",
+    "review_id": "4247597384feaea7c514d13e605921e0",
+    "conflicts": [
+      "window"
+    ],
+    "replayed": false
+  },
+  "before_review": {
+    "document": "policy",
+    "revision": 3,
+    "acl_epoch": 1,
+    "body": {
+      "channel": "chat",
+      "flag": true,
+      "window": 30
+    }
+  },
+  "approved": {
+    "document": "policy",
+    "revision": 4,
+    "review_id": "4247597384feaea7c514d13e605921e0",
+    "status": "approved",
+    "replayed": false
+  },
+  "approval_retry": {
+    "document": "policy",
+    "review_id": "4247597384feaea7c514d13e605921e0",
+    "revision": 4,
+    "status": "approved",
+    "replayed": true
+  },
+  "final": {
+    "document": "policy",
+    "revision": 4,
+    "acl_epoch": 1,
+    "body": {
+      "channel": "chat",
+      "flag": false,
+      "window": 60
+    }
+  },
+  "revoked_replay_denied": true,
+  "history": [
+    {
+      "revision": 1,
+      "parent": null,
+      "base": null,
+      "actor": "sam",
+      "operation": "create"
+    },
+    {
+      "revision": 2,
+      "parent": 1,
+      "base": 1,
+      "actor": "alex",
+      "operation": "a"
+    },
+    {
+      "revision": 3,
+      "parent": 2,
+      "base": 1,
+      "actor": "dev",
+      "operation": "b"
+    },
+    {
+      "revision": 4,
+      "parent": 3,
+      "base": 1,
+      "actor": "reviewer",
+      "operation": "approve"
+    }
+  ],
+  "audit": [
+    {
+      "seq": 1,
+      "actor": "sam",
+      "kind": "created",
+      "revision": 1,
+      "review_id": null
+    },
+    {
+      "seq": 2,
+      "actor": "alex",
+      "kind": "applied",
+      "revision": 2,
+      "review_id": null
+    },
+    {
+      "seq": 3,
+      "actor": "dev",
+      "kind": "merged",
+      "revision": 3,
+      "review_id": null
+    },
+    {
+      "seq": 4,
+      "actor": "dev",
+      "kind": "review_required",
+      "revision": 3,
+      "review_id": "4247597384feaea7c514d13e605921e0"
+    },
+    {
+      "seq": 5,
+      "actor": "reviewer",
+      "kind": "approved",
+      "revision": 4,
+      "review_id": "4247597384feaea7c514d13e605921e0"
+    },
+    {
+      "seq": 6,
+      "actor": "sam",
+      "kind": "acl_changed",
+      "revision": 4,
+      "review_id": null
+    }
+  ]
+}
