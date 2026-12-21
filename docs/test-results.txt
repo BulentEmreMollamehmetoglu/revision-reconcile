@@ -1,0 +1,35 @@
+test_actual_parallel_http_sync_has_no_lost_updates (test_api.ApiTests.test_actual_parallel_http_sync_has_no_lost_updates) ... ok
+test_duplicate_json_keys_and_conflicting_operation_rejected (test_api.ApiTests.test_duplicate_json_keys_and_conflicting_operation_rejected) ... ok
+test_real_http_sync_conflict_review_and_access (test_api.ApiTests.test_real_http_sync_conflict_review_and_access) ... ok
+test_revision_reads_and_revocation_via_owner_api (test_api.ApiTests.test_revision_reads_and_revocation_via_owner_api) ... ok
+test_workbench_html (test_api.ApiTests.test_workbench_html) ... ok
+test_cli_benchmark_checks_invariants (test_cli.CliTests.test_cli_benchmark_checks_invariants) ... ok
+test_cli_seed_sync_review_and_acl_commands (test_cli.CliTests.test_cli_seed_sync_review_and_acl_commands) ... ok
+test_committed_retry_survives_process_exit (test_ledger.LedgerTests.test_committed_retry_survives_process_exit) ... ok
+test_committed_retry_survives_reopen (test_ledger.LedgerTests.test_committed_retry_survives_reopen) ... ok
+test_concurrent_disjoint_writers_and_duplicate_receipts (test_ledger.LedgerTests.test_concurrent_disjoint_writers_and_duplicate_receipts) ... ok
+test_conflict_stages_whole_patch_and_approves (test_ledger.LedgerTests.test_conflict_stages_whole_patch_and_approves) ... ok
+test_current_acl_rechecked_before_replay (test_ledger.LedgerTests.test_current_acl_rechecked_before_replay) ... ok
+test_failed_transaction_does_not_advance_head_or_store_receipt (test_ledger.LedgerTests.test_failed_transaction_does_not_advance_head_or_store_receipt) ... ok
+test_noop_after_convergence_does_not_create_revision (test_ledger.LedgerTests.test_noop_after_convergence_does_not_create_revision) ... ok
+test_optimistic_wrong_base_is_rejected (test_ledger.LedgerTests.test_optimistic_wrong_base_is_rejected) ... ok
+test_owner_cannot_review_own_conflicting_submission (test_ledger.LedgerTests.test_owner_cannot_review_own_conflicting_submission) ... ok
+test_retry_receipt_and_mismatch (test_ledger.LedgerTests.test_retry_receipt_and_mismatch) ... ok
+test_review_rejection_no_revision (test_ledger.LedgerTests.test_review_rejection_no_revision) ... ok
+test_revision_lookup_is_immutable_and_acl_checked (test_ledger.LedgerTests.test_revision_lookup_is_immutable_and_acl_checked) ... ok
+test_role_checks_and_scope (test_ledger.LedgerTests.test_role_checks_and_scope) ... ok
+test_stale_disjoint_edit_reconciles (test_ledger.LedgerTests.test_stale_disjoint_edit_reconciles) ... ok
+test_stale_review_rejected_without_partial_write (test_ledger.LedgerTests.test_stale_review_rejected_without_partial_write) ... ok
+test_unset_grants_no_partial_write (test_ledger.LedgerTests.test_unset_grants_no_partial_write) ... ok
+test_boolean_number_differ (test_merge.MergeTests.test_boolean_number_differ) ... ok
+test_conflict_preserves_head_until_choice (test_merge.MergeTests.test_conflict_preserves_head_until_choice) ... ok
+test_delete_and_null_are_distinct (test_merge.MergeTests.test_delete_and_null_are_distinct) ... ok
+test_disjoint_fields_merge (test_merge.MergeTests.test_disjoint_fields_merge) ... ok
+test_patch_overlap_invalid (test_merge.MergeTests.test_patch_overlap_invalid) ... ok
+test_patch_removes_and_adds (test_merge.MergeTests.test_patch_removes_and_adds) ... ok
+test_same_value_converges (test_merge.MergeTests.test_same_value_converges) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 8.401s
+
+OK
