@@ -1,0 +1,22 @@
+name: Revision Reconcile verification
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.10', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Unit and integration tests
+        run: python -m unittest discover -s tests -v
+      - name: Demo and concurrent consistency checks
+        run: |
+          python -m revision_reconcile demo && python -m revision_reconcile bench --operations 64 --concurrency 8
